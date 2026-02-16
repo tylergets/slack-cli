@@ -872,6 +872,7 @@ dependencies = [
  "dotenvy",
  "reqwest",
  "serde",
+ "serde_json",
  "tokio",
 ]
 
